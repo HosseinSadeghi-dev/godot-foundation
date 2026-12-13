@@ -6,6 +6,5 @@ extends EditorScript
 func _run() -> void:
 	print("I'm Alive")
 	var aragoron: Character = Character.new("Hossein", "Sword")
-	aragoron.print_health()
-	aragoron.print_info()
-	
+	aragoron.health = 10000
+	print(aragoron.health)
