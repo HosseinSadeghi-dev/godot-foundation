@@ -1,6 +1,6 @@
 extends Node2D
 
-@onready var plane: Sprite2D = %Plane
+@onready var plane: Sprite2D = $Plane
 @onready var heli: Sprite2D = $Heli
 @onready var eating_sound: AudioStreamPlayer = $EatingSound
 
@@ -11,6 +11,12 @@ func _ready() -> void:
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
+	
+	#var planeDirToHeli: Vector2 = plane.position.direction_to(heli.position)
+	#print("planeDirToHeli",planeDirToHeli)
+	plane.look_at(get_global_mouse_position())
+	plane.move_local_x(100 * delta)
+	#plane.translate(planeDirToHeli * delta * 200)
 	
 	if Input.is_action_pressed("ui_left"):
 		plane.rotate(-1.5 * delta)

@@ -15,20 +15,21 @@ position = Vector2(683.49994, 383)
 scale = Vector2(1.1866319, 1.1790123)
 texture = ExtResource("1_npita")
 
-[node name="Heli" type="Sprite2D" parent="." unique_id=127015692]
-position = Vector2(403, 115)
-rotation = 1.5707964
-texture = ExtResource("3_2ucyk")
-
-[node name="EatingSound" type="AudioStreamPlayer" parent="." unique_id=1883023645]
-stream = ExtResource("5_fyc3p")
-volume_db = -12.772
-
 [node name="Carrier" type="Sprite2D" parent="." unique_id=1865616048]
 position = Vector2(979, 409)
 texture = ExtResource("6_t11xa")
 
-[node name="Plane" type="Sprite2D" parent="Carrier" unique_id=1952294588]
+[node name="Heli" type="Sprite2D" parent="." unique_id=127015692]
+z_index = 1
+position = Vector2(1052, 427)
+rotation = 1.5707964
+texture = ExtResource("3_2ucyk")
+
+[node name="Plane" type="Sprite2D" parent="." unique_id=1952294588]
 unique_name_in_owner = true
-position = Vector2(-840, -80)
+position = Vector2(989, 455)
 texture = ExtResource("2_i4j2t")
+
+[node name="EatingSound" type="AudioStreamPlayer" parent="." unique_id=1883023645]
+stream = ExtResource("5_fyc3p")
+volume_db = -12.772
