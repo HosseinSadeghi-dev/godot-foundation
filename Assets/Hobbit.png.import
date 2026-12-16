@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dypt20xyov7mi"
-path="res://.godot/imported/Carrier.png-2909b4d7d1c30f76b27adfee56f957c3.ctex"
+uid="uid://ttc87v6oa2yh"
+path="res://.godot/imported/Hobbit.png-034fe2c1950ac75b890e635bad3e8804.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Carrier.png"
-dest_files=["res://.godot/imported/Carrier.png-2909b4d7d1c30f76b27adfee56f957c3.ctex"]
+source_file="res://Assets/Hobbit.png"
+dest_files=["res://.godot/imported/Hobbit.png-034fe2c1950ac75b890e635bad3e8804.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://djmtulaoq5mij"
-path="res://.godot/imported/Helicopter.png-b9988d091973c4cc95a4da7fa96f5058.ctex"
+uid="uid://xsu0lhff7bxl"
+path="res://.godot/imported/Bg.png-fb821bf5105eede2aaad6a9b577f23b9.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Helicopter.png"
-dest_files=["res://.godot/imported/Helicopter.png-b9988d091973c4cc95a4da7fa96f5058.ctex"]
+source_file="res://Assets/Bg.png"
+dest_files=["res://.godot/imported/Bg.png-fb821bf5105eede2aaad6a9b577f23b9.ctex"]
 
 [params]
 
